@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · BCA Notes</title>
+<meta name="description" content="BCA Notes does not require a login and does not collect personal information. Read how we handle your privacy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#16285C;
+    --text:#3B4562;
+    --muted:#677190;
+    --paper:#F2F4FA;
+    --sheet:#FFFFFF;
+    --rule:#D5DBEC;
+    --rule-soft:#E8ECF6;
+    --mark:#C5D3FA;
+    --mark-soft:#E3EAFD;
+    --margin:#E0565B;
+    --link:#2F4FC4;
+    --display:"Young Serif", Georgia, serif;
+    --body:"Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:24px}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+  body{
+    margin:0;background:var(--paper);color:var(--text);
+    font-family:var(--body);font-size:17px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}
+  a:hover{text-decoration-thickness:2px}
+  :focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:4px}
+  .skip{position:absolute;left:-999px;top:12px;background:var(--ink);color:#fff;padding:8px 14px;border-radius:8px;z-index:10}
+  .skip:focus{left:12px}
+
+  /* ---------- Top bar ---------- */
+  .topbar{border-bottom:1px solid var(--rule);background:var(--sheet)}
+  .topbar-inner{max-width:1180px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-family:var(--display);font-weight:400;font-size:21px;letter-spacing:-.01em}
+  .brand svg{flex:none}
+  .topbar-note{font-size:15px;color:var(--ink);text-decoration:none;border:1.5px solid var(--ink);padding:5px 14px;border-radius:999px}
+  .topbar-note:hover{background:var(--ink);color:#fff}
+
+  /* ---------- Hero ---------- */
+  .hero{background:var(--sheet);border-bottom:1px solid var(--rule);position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;top:0;bottom:0;left:max(64px, calc(50% - 590px + 2px));border-left:2px solid var(--margin);opacity:.55}
+  .hero::after{content:"";position:absolute;left:max(22px, calc(50% - 590px - 40px));top:50%;width:16px;height:16px;margin-top:-80px;border-radius:50%;background:var(--paper);box-shadow:inset 0 1px 3px rgba(22,40,92,.25),0 80px 0 0 var(--paper),0 160px 0 0 var(--paper)}
+  .hero-inner{
+    max-width:1180px;margin:0 auto;padding:64px 28px 72px 60px;position:relative;
+    display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:start;
+  }
+  .hero h1{
+    font-family:var(--display);font-weight:400;color:var(--ink);
+    font-size:clamp(48px,7.2vw,96px);line-height:.95;letter-spacing:-.02em;margin:0 0 28px;
+  }
+  .hero h1 .sub{display:block;font-family:var(--body);font-size:max(.2em,17px);letter-spacing:0;color:var(--muted);margin-top:.9em;line-height:1.2}
+  .hero .lede{font-size:19px;max-width:34em;margin:0 0 16px;color:var(--text)}
+  .hero .lede + p{max-width:36em;color:var(--muted);font-size:16px;margin:0}
+  .updated{
+    display:inline-flex;align-items:center;gap:10px;margin:0 0 28px;
+    font-size:15px;color:var(--ink);background:var(--paper);border:1px solid var(--rule);
+    padding:6px 14px 6px 10px;border-radius:999px;
+  }
+  .updated svg{color:var(--muted)}
+
+  /* At-a-glance checklist */
+  .glance{
+    background:var(--sheet);border:1px solid var(--rule);border-top:5px solid var(--margin);border-radius:6px 6px 14px 14px;
+    padding:24px 26px 20px;box-shadow:0 20px 40px -26px rgba(22,40,92,.55);
+  }
+  .glance h2{font-family:var(--display);font-weight:400;color:var(--ink);font-size:24px;margin:0 0 4px;letter-spacing:-.01em}
+  .glance .sub{font-size:14px;color:var(--muted);margin:0 0 16px}
+  .glance ul{list-style:none;margin:0;padding:0}
+  .glance li{display:grid;grid-template-columns:22px 1fr;gap:12px;padding:11px 0;border-top:1px solid #DCE6F2;font-size:15.5px;line-height:1.5}
+  .glance li:first-child{border-top:0}
+  .tick{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;margin-top:1px;background:var(--mark-soft)}
+  .glance li a{color:var(--ink);font-weight:700;text-decoration:none;border-bottom:1px solid var(--rule)}
+  .glance li a:hover{border-bottom-color:var(--ink)}
+  .glance .fine{font-size:13px;color:var(--muted);margin:14px 0 0}
+
+  /* ---------- Layout ---------- */
+  .layout{max-width:1180px;margin:0 auto;padding:56px 28px 96px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:64px}
+
+  /* Table of contents */
+  .toc{position:sticky;top:24px;align-self:start;max-height:calc(100vh - 48px);overflow:auto;padding-right:6px}
+  .toc summary{list-style:none;cursor:default;font-family:var(--display);font-weight:400;color:var(--ink);font-size:17px;margin-bottom:12px}
+  .toc summary::-webkit-details-marker{display:none}
+  .toc ol{list-style:none;margin:0;padding:0}
+  .toc ol ol{margin:2px 0 6px 14px;padding-left:12px;border-left:1px solid var(--rule)}
+  .toc a{
+    display:flex;padding:5px 10px;margin-left:-10px;border-radius:6px;
+    color:var(--text);text-decoration:none;font-size:14.5px;line-height:1.4;
+    transition:background-color .25s ease,color .25s ease;
+  }
+  .toc ol ol a{font-size:14px;color:var(--muted)}
+  .toc a:hover{color:var(--ink);background:var(--rule-soft)}
+  .toc a.active{background:var(--mark-soft);color:var(--ink);font-weight:700;box-shadow:inset 3px 0 0 var(--ink)}
+  .toc .num{flex:none;min-width:2.1em;font-variant-numeric:tabular-nums;color:var(--muted);font-weight:400}
+  .toc a.active .num{color:var(--ink)}
+
+  /* ---------- Article ---------- */
+  article{max-width:72ch}
+  article section{padding-bottom:48px;margin-bottom:48px;border-bottom:1px solid var(--rule)}
+  article section:last-of-type{border-bottom:0;margin-bottom:0}
+  article h2{
+    font-family:var(--display);font-weight:400;color:var(--ink);
+    font-size:clamp(28px,3.2vw,36px);line-height:1.15;letter-spacing:-.02em;margin:0 0 20px;
+    display:flex;gap:14px;align-items:baseline;
+  }
+  article h2 .n{
+    flex:none;font-family:var(--body);font-size:.55em;font-weight:700;color:#fff;background:var(--ink);
+    border:0;border-radius:50%;min-width:1.9em;height:1.9em;
+    display:inline-grid;place-items:center;transform:translateY(-.12em);letter-spacing:0;
+  }
+  article h3{font-family:var(--display);font-weight:400;color:var(--ink);font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:40px 0 12px}
+  article h4{font-family:var(--display);font-weight:400;color:var(--ink);font-size:19px;margin:28px 0 8px}
+  article h3 .n, article h4 .n{color:var(--muted);font-weight:500;margin-right:8px;font-variant-numeric:tabular-nums}
+  article p{margin:0 0 16px}
+  article ul{margin:0 0 18px;padding-left:22px}
+  article li{margin:6px 0}
+  article li::marker{color:var(--muted)}
+  .anchor{opacity:0;margin-left:6px;text-decoration:none;color:var(--muted);font-weight:500;font-size:.8em;transition:opacity .15s}
+  h2:hover .anchor,h3:hover .anchor,h4:hover .anchor,.anchor:focus-visible{opacity:1}
+
+  /* Definitions */
+  .defs{margin:8px 0 0;border:1px solid var(--rule);border-radius:14px;background:var(--sheet);overflow:hidden}
+  .defs > div{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:16px 20px;border-top:1px solid var(--rule-soft)}
+  .defs > div:first-child{border-top:0}
+  .defs dt{font-family:var(--display);font-weight:400;color:var(--ink);font-size:16.5px}
+  .defs dd{margin:0;font-size:16px}
+  .defs dd p{margin:0 0 8px}.defs dd p:last-child{margin:0}
+
+  /* Chips for data types */
+  .chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0!important;margin:4px 0 20px!important}
+  .chips li{margin:0;background:var(--sheet);border:1.5px solid var(--rule);border-radius:999px;padding:6px 16px 6px 12px;color:var(--ink);font-weight:700;font-size:15px;display:flex;align-items:center;gap:8px}
+  .chips svg{color:var(--ink)}
+
+  /* Purpose list */
+  .purposes{list-style:none;padding:0!important;margin:8px 0 28px!important}
+  .purposes li{margin:0;padding:14px 0 14px 18px;border-left:3px solid var(--rule);margin-bottom:6px}
+  .purposes li:hover{border-left-color:var(--ink)}
+  .purposes strong{color:var(--ink)}
+
+  /* Retention table */
+  .table-wrap{overflow-x:auto;margin:20px 0 28px;border:1px solid var(--rule);border-radius:14px;background:var(--sheet)}
+  table{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.5}
+  caption{text-align:left;padding:14px 18px 0;font-size:14px;color:var(--muted)}
+  th,td{text-align:left;vertical-align:top;padding:14px 18px;border-top:1px solid var(--rule-soft)}
+  thead th{font-family:var(--display);font-weight:400;color:var(--ink);font-size:15px;border-top:0;background:var(--paper)}
+  tbody th{font-weight:700;color:var(--ink);width:150px}
+  .period{min-width:150px}
+  .period b{white-space:nowrap}
+  main{min-width:0}
+  .period b{background:var(--mark-soft);color:var(--ink);padding:1px 8px;border-radius:6px}
+
+  .sms-terms{font-size:15px;color:var(--muted);background:var(--sheet);border:1px dashed var(--rule);border-radius:10px;padding:12px 16px}
+  .facts{list-style:none;padding:0!important;margin:20px 0 24px!important;border:1px solid var(--rule);border-radius:14px;background:var(--sheet);overflow:hidden}
+  .facts li{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:0;padding:14px 18px;border-top:1px solid var(--rule-soft)}
+  .facts li:first-child{border-top:0}
+  .facts .what{color:var(--ink)}
+  .badge{flex:none;font-size:14px;font-weight:700;color:var(--ink);background:var(--mark-soft);padding:3px 12px;border-radius:999px;white-space:nowrap}
+  .badge.maybe{background:var(--paper);color:var(--muted);border:1px solid var(--rule)}
+  @media (max-width:600px){.facts li{flex-direction:column;align-items:flex-start;gap:6px}}
+  /* Callout */
+  .callout{display:grid;grid-template-columns:28px 1fr;gap:14px;background:var(--sheet);border:1px solid var(--rule);border-left:4px solid var(--ink);border-radius:12px;padding:16px 20px;margin:20px 0}
+  .callout p:last-child{margin-bottom:0}
+  .callout svg{color:var(--ink);margin-top:3px}
+
+  /* Contact */
+  .contact-card{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:var(--ink);color:#fff;border-radius:18px;padding:26px 28px;margin-top:12px}
+  .contact-card p{margin:0;color:#D6DEEC}
+  .contact-card strong{display:block;font-family:var(--display);font-size:20px;color:#fff;margin-bottom:2px}
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--mark-soft);color:var(--ink);font-weight:700;text-decoration:none;padding:12px 20px;border-radius:12px;border:1.5px solid var(--mark-soft);word-break:break-all}
+  .btn:hover{background:#fff;border-color:#fff;text-decoration:none}
+  .contact-card .btn:focus-visible{outline-color:#fff}
+
+  /* Footer */
+  footer{border-top:1px solid var(--rule);background:var(--sheet)}
+  .foot{max-width:1180px;margin:0 auto;padding:24px 28px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:var(--muted)}
+  .foot a{color:var(--muted)}
+
+  .to-top{position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;background:var(--ink);border:0;color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px -10px rgba(22,40,92,.7);opacity:0;pointer-events:none;transition:opacity .2s;text-decoration:none}
+  .to-top.show{opacity:1;pointer-events:auto}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:960px){
+    .hero-inner{grid-template-columns:1fr;gap:40px;padding:48px 22px 56px}
+    .layout{grid-template-columns:1fr;gap:32px;padding:36px 22px 80px}
+    .toc{position:static;max-height:none;overflow:visible;background:var(--sheet);border:1px solid var(--rule);border-radius:14px;padding:14px 18px}
+    .toc summary{cursor:pointer;margin:0;display:flex;justify-content:space-between;align-items:center}
+    .toc summary::after{content:"+";font-size:22px;line-height:1;color:var(--muted)}
+    .toc[open] summary::after{content:"–"}
+    .toc[open] summary{margin-bottom:12px}
+    .topbar-inner{padding:12px 22px}
+  }
+  @media (max-width:600px){
+    body{font-size:16.5px}
+    .topbar-note{display:none}
+    .defs > div{grid-template-columns:1fr;gap:4px}
+    .glance{padding:22px 20px 18px}
+    .hero::before,.hero::after{display:none}
+    .hero-inner{padding-left:22px}
+    article h2{gap:10px}
+    thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+    table,tbody,tr,th,td{display:block;width:auto}
+    tbody th{width:auto;background:var(--paper);padding:12px 16px;border-top:1px solid var(--rule)}
+    tbody tr:first-child th{border-top:0}
+    td{padding:8px 16px 8px 104px;border-top:0;position:relative}
+    td::before{content:attr(data-label);color:var(--muted);font-size:13.5px;position:absolute;left:16px;font-weight:400}
+    td[data-label="Data"]{padding-top:14px;font-weight:700;color:var(--ink);border-top:1px solid var(--rule-soft)}
+    td[data-label="Data"]::before{top:16px}
+    tbody th + td{border-top:0}
+    td:last-child{padding-bottom:14px}
+    .period b{white-space:normal}
+  }
+  @media print{
+    .topbar,.toc,.to-top,footer{display:none}
+    .layout{display:block;padding:0}
+    .hero{background:none}
+    .glance{box-shadow:none}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the policy</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top" aria-label="BCA Notes home">
+      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true">
+        <rect x="4" y="2" width="24" height="28" rx="5" fill="#16285C"/>
+        <path d="M10 2v28" stroke="#E0565B" stroke-width="1.8"/>
+        <path d="M17 11l-3 5 3 5M21 11l3 5-3 5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      BCA Notes
+    </a>
+    <a class="topbar-note" href="#contact-us">Contact</a>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <h1>Privacy Policy<span class="sub">BCA Notes</span></h1>
+      <p class="updated">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+        <span>Last updated: <time datetime="2026-12-13">13 December 2026</time></span>
+      </p>
+      <p class="lede">BCA Notes works without an account or login. You can open the app and use it straight away, and We do not collect, store or share any personal information about You.</p>
+      <p>This Privacy Policy explains what that means in practice, the few situations where information might reach Us (for example, if You email Us), and the choices You have.</p>
+    </div>
+
+    <aside class="glance" aria-labelledby="glance-title">
+      <h2 id="glance-title">Your privacy, at a glance</h2>
+      <p class="sub">The key points. The full policy below is what applies.</p>
+      <ul>
+        <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3.5" fill="none" stroke="#16285C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>No account or login. <a href="#no-account-needed">Just open the app and use it</a>.</span></li>
+        <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3.5" fill="none" stroke="#16285C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>We <a href="#information-we-collect">don't collect personal information</a> such as your name, email or phone number.</span></li>
+        <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3.5" fill="none" stroke="#16285C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>No <a href="#information-we-collect">tracking cookies, usage analytics or advertising IDs</a>.</span></li>
+        <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3.5" fill="none" stroke="#16285C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>There's nothing for us to <a href="#sharing-and-selling">share or sell</a>.</span></li>
+        <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3.5" fill="none" stroke="#16285C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Emailing us is optional. <a href="#if-you-contact-us">We only use your email to reply</a>.</span></li>
+      </ul>
+    </aside>
+  </div>
+</div>
+
+<div class="layout">
+  <details class="toc" id="toc" open>
+    <summary>Contents</summary>
+    <nav aria-label="Policy contents">
+      <ol>
+        <li><a href="#about-this-policy"><span class="num">1.</span>About This Policy</a></li>
+        <li><a href="#no-account-needed"><span class="num">2.</span>No Account Needed</a></li>
+        <li><a href="#information-we-collect"><span class="num">3.</span>Information We Collect</a></li>
+        <li><a href="#if-you-contact-us"><span class="num">4.</span>If You Contact Us</a></li>
+        <li><a href="#sharing-and-selling"><span class="num">5.</span>Sharing and Selling of Data</a></li>
+        <li><a href="#third-party-services"><span class="num">6.</span>Third-Party Services and Links</a></li>
+        <li><a href="#data-retention-and-deletion"><span class="num">7.</span>Data Retention and Deletion</a></li>
+        <li><a href="#security"><span class="num">8.</span>Security</a></li>
+        <li><a href="#children-s-privacy"><span class="num">9.</span>Children's Privacy</a></li>
+        <li><a href="#changes-to-this-privacy-policy"><span class="num">10.</span>Changes to this Privacy Policy</a></li>
+        <li><a href="#contact-us"><span class="num">11.</span>Contact Us</a></li>
+      </ol>
+    </nav>
+  </details>
+
+  <main id="main">
+    <article>
+
+      <section id="about-this-policy" aria-labelledby="h-1">
+        <h2 id="h-1"><span class="n">1</span><span>About This Policy<a class="anchor" href="#about-this-policy" aria-label="Link to this section">#</a></span></h2>
+        <p>This Privacy Policy applies to BCA Notes (the "Application" or "Service"), provided by BCA Notes ("the Company", "We", "Us" or "Our"), based in Uttar Pradesh, India. "You" means the person using the Service.</p>
+        <p>It describes how We handle information when You use the Service. In short: We have designed BCA Notes so that it does not need to know who You are.</p>
+      </section>
+      <section id="no-account-needed" aria-labelledby="h-2">
+        <h2 id="h-2"><span class="n">2</span><span>No Account Needed<a class="anchor" href="#no-account-needed" aria-label="Link to this section">#</a></span></h2>
+        <p>We have removed accounts and sign-in from BCA Notes. You do not need to register, log in or provide any details to use the Service, and every feature is available without an account.</p>
+        <div class="callout">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.5-2"/></svg>
+          <div><p>If You previously created an account, You no longer need it to use the Service. If You would like Us to confirm that any information from that account has been deleted, please <a href="#contact-us">contact Us</a>.</p></div>
+        </div>
+      </section>
+      <section id="information-we-collect" aria-labelledby="h-3">
+        <h2 id="h-3"><span class="n">3</span><span>Information We Collect<a class="anchor" href="#information-we-collect" aria-label="Link to this section">#</a></span></h2>
+        <p>We do not collect, store or process any Personal Information about You when You use the Service. Personal Information means any information that relates to an identified or identifiable individual.</p>
+        <ul class="facts">
+          <li><span class="what">Name, email address, phone number</span><span class="badge">Not collected</span></li>
+          <li><span class="what">Account, username or password</span><span class="badge">Not collected</span></li>
+          <li><span class="what">Usage data (IP address, device IDs, pages viewed)</span><span class="badge">Not collected</span></li>
+          <li><span class="what">Cookies and tracking technologies</span><span class="badge">Not used</span></li>
+          <li><span class="what">Text messages (SMS) or phone number</span><span class="badge">Not collected</span></li>
+          <li><span class="what">Location, contacts, photos or files</span><span class="badge">Not collected</span></li>
+          <li><span class="what">Emails You choose to send Us</span><span class="badge maybe">Only if You write to Us</span></li>
+        </ul>
+        <p>We do not use analytics tools, advertising identifiers, cookies or similar tracking technologies to monitor how You use the Service.</p>
+      </section>
+      <section id="if-you-contact-us" aria-labelledby="h-4">
+        <h2 id="h-4"><span class="n">4</span><span>If You Contact Us<a class="anchor" href="#if-you-contact-us" aria-label="Link to this section">#</a></span></h2>
+        <p>Contacting Us is entirely optional. If You choose to email Us, We will receive Your email address and anything You include in Your message.</p>
+        <p>We use this information only to read and reply to Your message. We do not add You to any mailing list, use it for marketing, or share it with anyone else.</p>
+      </section>
+      <section id="sharing-and-selling" aria-labelledby="h-5">
+        <h2 id="h-5"><span class="n">5</span><span>Sharing and Selling of Data<a class="anchor" href="#sharing-and-selling" aria-label="Link to this section">#</a></span></h2>
+        <p>Because We do not collect Personal Information, We have none to share, rent or sell. We do not sell or share any information with advertisers, data brokers or other third parties.</p>
+        <p>We may disclose the contents of an email You send Us only if We are required to do so by law or in response to a valid request by a public authority (for example, a court or a government agency).</p>
+      </section>
+      <section id="third-party-services" aria-labelledby="h-6">
+        <h2 id="h-6"><span class="n">6</span><span>Third-Party Services and Links<a class="anchor" href="#third-party-services" aria-label="Link to this section">#</a></span></h2>
+        <h3>App stores and platforms</h3>
+        <p>If You download BCA Notes from an app store (such as Google Play or the Apple App Store), the store operator may collect information about Your download and device under its own privacy policy. We do not control, and do not receive personal information from, that collection.</p>
+        <h3>Links to other websites</h3>
+        <p>The Service may contain links to websites that are not operated by Us. If You click on a third-party link, You will be directed to that third party's site. We have no control over and assume no responsibility for the content, privacy policies or practices of any third-party sites or services, and We advise You to review the privacy policy of every site You visit.</p>
+      </section>
+      <section id="data-retention-and-deletion" aria-labelledby="h-7">
+        <h2 id="h-7"><span class="n">7</span><span>Data Retention and Deletion<a class="anchor" href="#data-retention-and-deletion" aria-label="Link to this section">#</a></span></h2>
+        <p>As We do not collect Personal Information through the Service, there is no such information for Us to retain or delete.</p>
+        <p>If You email Us, We keep Your message only for as long as needed to respond to You and handle any follow-up. You can ask Us to delete Your email correspondence at any time by <a href="#contact-us">contacting Us</a>.</p>
+      </section>
+      <section id="security" aria-labelledby="h-8">
+        <h2 id="h-8"><span class="n">8</span><span>Security<a class="anchor" href="#security" aria-label="Link to this section">#</a></span></h2>
+        <p>No method of transmission over the Internet, or method of electronic storage, is 100% secure. Because the Service does not collect Personal Information, the risk to Your personal data from using it is minimal. We take reasonable steps to protect any email correspondence You send Us.</p>
+      </section>
+      <section id="children-s-privacy" aria-labelledby="h-9">
+        <h2 id="h-9"><span class="n">9</span><span>Children's Privacy<a class="anchor" href="#children-s-privacy" aria-label="Link to this section">#</a></span></h2>
+        <p>The Service is not directed to anyone under the age of 16. Because the Service does not collect Personal Information from any user, We do not knowingly collect Personal Information from children.</p>
+        <p>If You are a parent or guardian and You believe Your child has sent Us Personal Information (for example, by email), please contact Us and We will delete it.</p>
+      </section>
+      <section id="changes-to-this-privacy-policy" aria-labelledby="h-10">
+        <h2 id="h-10"><span class="n">10</span><span>Changes to this Privacy Policy<a class="anchor" href="#changes-to-this-privacy-policy" aria-label="Link to this section">#</a></span></h2>
+        <p>We may update this Privacy Policy from time to time, for example if We add new features to the Service. When We do, We will post the updated policy on this page and update the "Last updated" date at the top.</p>
+        <p>If a change means We would begin collecting Personal Information, We will clearly explain this in the updated policy and within the Service before it takes effect. You are advised to review this Privacy Policy periodically.</p>
+      </section>
+      <section id="contact-us" aria-labelledby="h-11">
+        <h2 id="h-11"><span class="n">11</span><span>Contact Us<a class="anchor" href="#contact-us" aria-label="Link to this section">#</a></span></h2>
+        <p>If You have any questions about this Privacy Policy, You can contact Us:</p>
+        <div class="contact-card">
+          <div>
+            <strong>Questions about your privacy?</strong>
+            <p>Email us and we'll get back to you.</p>
+          </div>
+          <a class="btn" href="mailto:contact@invospec.com">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 7l9 6 9-6"/></svg>
+            contact@invospec.com
+          </a>
+        </div>
+      </section>
+
+    </article>
+  </main>
+</div>
+
+<footer>
+  <div class="foot">
+    <span>© <span id="yr">2026</span> BCA Notes. All rights reserved.</span>
+    <span>Last updated <time datetime="2026-12-13">13 December 2026</time> · <a href="#top">Back to top</a></span>
+  </div>
+</footer>
+
+<a class="to-top" href="#top" aria-label="Back to top">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</a>
+
+<script>
+(function(){
+  // Year in footer
+  var yr = document.getElementById('yr'); if (yr) yr.textContent = new Date().getFullYear();
+
+  // Collapse contents on small screens
+  var toc = document.getElementById('toc');
+  var mq = window.matchMedia('(max-width: 960px)');
+  function syncToc(){ if (mq.matches) toc.removeAttribute('open'); else toc.setAttribute('open',''); }
+  syncToc();
+  if (mq.addEventListener) mq.addEventListener('change', syncToc);
+  toc.querySelector('summary').addEventListener('click', function(e){ if (!mq.matches) e.preventDefault(); });
+  toc.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){ if (mq.matches) toc.removeAttribute('open'); });
+  });
+
+  // Highlight the current section in the contents
+  var links = Array.prototype.slice.call(toc.querySelectorAll('a[href^="#"]'));
+  var targets = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var toTop = document.querySelector('.to-top');
+  function onScroll(){
+    var y = window.scrollY + 120, current = -1;
+    targets.forEach(function(t,i){ if (t && t.getBoundingClientRect().top + window.scrollY <= y) current = i; });
+    links.forEach(function(a,i){ a.classList.toggle('active', i === current); });
+    toTop.classList.toggle('show', window.scrollY > 700);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
